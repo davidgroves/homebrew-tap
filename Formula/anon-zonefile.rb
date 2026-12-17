@@ -4,7 +4,6 @@ class AnonZonefile < Formula
   url "https://github.com/davidgroves/anon-zonefile/releases/download/v0.1.0/anon-zonefile-macos-aarch64.tar.gz"
   sha256 "f67429e61bdcde6db9af0425d2a61d29d90ca88c93f6e4a4f8454faeb9de0963"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.1.0"
 
   depends_on arch: :arm64
 
