@@ -1,8 +1,8 @@
 class DwgDnssecSigner < Formula
   desc "DNSSEC zone signer for very large zones"
   homepage "https://github.com/davidgroves/dwg-dnssec-signer"
-  url "https://github.com/davidgroves/dwg-dnssec-signer/releases/download/v0.13.0/dwg-dnssec-signer-macos-aarch64.tar.gz"
-  sha256 "c86e4ba6ecf8eae7637bab936a88511fa44bbad7c9d08602dfcad312ecae5d82"
+  url "https://github.com/davidgroves/dwg-dnssec-signer/releases/download/v0.14.0/dwg-dnssec-signer-macos-aarch64.tar.gz"
+  sha256 "5b4f643c1e94baae64eb29e11e01083532e4e61953fe2b9b22227c6298680c43"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
@@ -14,6 +14,6 @@ class DwgDnssecSigner < Formula
   end
 
   test do
-    assert_match "0.13.0", shell_output("#{bin}/dwg-dnssec-signer --version")
+    assert_match "0.14.0", shell_output("#{bin}/dwg-dnssec-signer --version")
   end
 end
